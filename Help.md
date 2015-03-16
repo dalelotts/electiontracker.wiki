@@ -2,7 +2,7 @@ The information provided shows basic use of the election tracker and its many fe
 
 <wiki:toc max_depth="1" />
 
-= Creating an election =
+# Creating an election 
 
 1. Go under the insert menu
 
@@ -12,7 +12,7 @@ The information provided shows basic use of the election tracker and its many fe
 
 4. Hit save and the election should be created!
 
-= Creating a candidate =
+# Creating a candidate 
 
 1. Go under the insert menu
 
@@ -20,7 +20,7 @@ The information provided shows basic use of the election tracker and its many fe
 
 3. Enter in the required fields and select save.
 
-= Creating a contest =
+# Creating a contest 
 
 1. Go under the insert menu
 
@@ -28,7 +28,7 @@ The information provided shows basic use of the election tracker and its many fe
 
 3. Enter in the required fields and select save.
 
-= Creating a county =
+# Creating a county
 
 1. Go under the insert menu
 
@@ -36,7 +36,7 @@ The information provided shows basic use of the election tracker and its many fe
 
 3. Enter in the required fields and select save.
 
-= Creating a political party =
+# Creating a political party
 
 1. Go under the insert menu
 
@@ -44,7 +44,7 @@ The information provided shows basic use of the election tracker and its many fe
 
 3. Enter in the required fields and select save.
 
-= Inserting vote results =
+# Inserting vote results 
 
 1. Go under the insert menu
 
@@ -56,7 +56,7 @@ The information provided shows basic use of the election tracker and its many fe
 
 5. Select save.
 
-= Clearing votes =
+# Clearing votes
 
 1. Select an election from elections - active tab.
 
@@ -64,7 +64,7 @@ The information provided shows basic use of the election tracker and its many fe
 
 3. Select save.
 
-= Changing to inactive/active =
+# Changing to inactive/active 
 
 1. Open up what you wish to change from active/inactive.
 
@@ -72,7 +72,7 @@ The information provided shows basic use of the election tracker and its many fe
 
 3. Select save.
 
-= Changing server options =
+# Changing server options =
 
 1. Go under the file menu
 
