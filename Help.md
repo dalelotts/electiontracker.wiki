@@ -72,7 +72,7 @@ The information provided shows basic use of the election tracker and its many fe
 
 3. Select save.
 
-# Changing server options =
+# Changing server options
 
 1. Go under the file menu
 
